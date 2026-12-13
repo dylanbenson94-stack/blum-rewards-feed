@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:33:31.632Z",
+  "updated_at": "2026-12-13T21:43:41.978Z",
   "disclaimer": "Blūm is not affiliated with these brands unless stated.",
   "offers": [
     {
@@ -48,18 +48,6 @@
       "url": "https://orgain.com",
       "terms": "15% off subscription products, applied in cart.",
       "point_cost": 100,
-      "added_at": "2026-11-22"
-    },
-    {
-      "id": "renpho",
-      "brand": "Renpho",
-      "title": "10% off your next purchase",
-      "type": "signup",
-      "category": "scales_tracking",
-      "code": null,
-      "url": "https://renpho.com",
-      "terms": "Unlock 10% OFF your next purchase—just share your email and phone number with us!",
-      "point_cost": 75,
       "added_at": "2026-11-22"
     },
     {
