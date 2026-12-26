@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:02:11.811Z",
+  "updated_at": "2026-12-26T06:00:13.143Z",
   "disclaimer": "Blūm is not affiliated with these brands unless stated.",
   "offers": [
     {
@@ -48,18 +48,6 @@
       "url": "https://orgain.com",
       "terms": "15% off subscription products, applied in cart.",
       "point_cost": 100,
-      "added_at": "2026-11-22"
-    },
-    {
-      "id": "theraband",
-      "brand": "TheraBand",
-      "title": "20% off your first order",
-      "type": "code",
-      "category": "strength_fitness",
-      "code": "MYFIRST20",
-      "url": "https://theraband.com",
-      "terms": "",
-      "point_cost": 150,
       "added_at": "2026-11-22"
     },
     {
