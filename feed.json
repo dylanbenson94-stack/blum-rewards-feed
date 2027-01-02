@@ -1,19 +1,7 @@
 {
-  "updated_at": "2027-01-01T19:59:02.811Z",
+  "updated_at": "2027-01-02T06:22:31.522Z",
   "disclaimer": "Blūm is not affiliated with these brands unless stated.",
   "offers": [
-    {
-      "id": "liquid-iv",
-      "brand": "Liquid I.V.",
-      "title": "20% off your first order",
-      "type": "code",
-      "category": "hydration",
-      "code": "EXTRA20",
-      "url": "https://www.liquid-iv.com",
-      "terms": "20% off first order with code EXTRA20.",
-      "point_cost": 75,
-      "added_at": "2026-11-22"
-    },
     {
       "id": "factor",
       "brand": "Factor",
